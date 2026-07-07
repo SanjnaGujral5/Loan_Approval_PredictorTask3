@@ -1,4 +1,4 @@
-# 🏦 Loan Approval Predictor
+# Loan Approval Predictor
 
 A Machine Learning project that predicts whether a loan application will be **Approved** or **Rejected** based on applicant information.
 
@@ -8,7 +8,7 @@ This project uses supervised machine learning algorithms to analyze loan applica
 
 ---
 
-## 🚀 Features
+## Features
 
 - Data preprocessing and cleaning
 - Label Encoding of categorical features
@@ -24,7 +24,7 @@ This project uses supervised machine learning algorithms to analyze loan applica
 
 ---
 
-## 🤖 Machine Learning Models
+## Machine Learning Models
 
 - Logistic Regression
 - Decision Tree Classifier
@@ -32,7 +32,7 @@ This project uses supervised machine learning algorithms to analyze loan applica
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 | Model | Accuracy |
 |--------|----------|
@@ -44,7 +44,7 @@ This project uses supervised machine learning algorithms to analyze loan applica
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 This project uses the **Loan Approval Prediction Dataset**.
 
